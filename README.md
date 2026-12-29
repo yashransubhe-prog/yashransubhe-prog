@@ -1,218 +1,145 @@
 <div align="center">
 
-# YASH RANSUBHE
+<img src="https://raw.githubusercontent.com/yashransubhe-prog/yashransubhe-prog/main/assets/static-hero.svg" width="100%" alt="Yash Ransubhe developer workstation banner"/>
 
-### Building software that investigates, protects and explains.
+# Yash Ransubhe
 
-<p>
-  <a href="https://codeforensic-web.onrender.com/"><img src="https://img.shields.io/badge/Launch-CodeForensic-6C4BFF?style=for-the-badge&logo=render&logoColor=white" alt="Launch CodeForensic"></a>
-  <a href="https://github.com/yashransubhe-prog/codeforensic"><img src="https://img.shields.io/badge/Featured-CodeForensic-111827?style=for-the-badge&logo=github&logoColor=white" alt="CodeForensic"></a>
-</p>
+### Full-Stack Developer • Flutter / Dart • TypeScript / Node.js
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=900&color=7C5CFF&center=true&vCenter=true&width=900&lines=Software+Investigation+%E2%86%92+Security+%E2%86%92+AI;I+build+products%2C+not+just+screens.;Every+change+leaves+evidence." alt="Animated intro">
+B.Tech CSE student at **NSRIT (2024–2028)** building mobile and web products with a growing focus on **security, cloud and scalable software engineering**.
 
-</div>
+<a href="https://www.linkedin.com/in/yash-ransubhe-252258287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:yashransubhe@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/yashransubhe-prog?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
----
+<br/><br/>
 
-## 01 / PROFILE
-
-I am **Yash**, a Computer Science student building full-stack products with a focus on **software investigation, security, AI-assisted analysis and high-quality product design**.
-
-My current flagship project is **CodeForensic** — a forensic workspace that turns repositories, web targets and technical evidence into an investigation experience.
-
-<div align="center">
-
-| Focus | What I build |
-|---|---|
-| **Software Intelligence** | Evidence-first repository analysis and dependency tracing |
-| **Security** | Static/heuristic findings, web-security signals and Windows telemetry direction |
-| **AI** | Project-aware assistance grounded in technical evidence |
-| **Product Engineering** | React interfaces, backend APIs, databases, deployment and UX |
+<img width="420" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer working at computer"/>
 
 </div>
 
 ---
 
-## 02 / FEATURED SYSTEM — CODEFORENSIC
-
 <div align="center">
-
-### Investigate. Trace. Explain.
-
-**A forensic workspace for understanding code, dependencies, security signals, change history and website behavior.**
-
-<a href="https://codeforensic-web.onrender.com/">
-  <img src="https://img.shields.io/badge/LIVE_PRODUCT-OPEN_NOW-19B88A?style=for-the-badge" alt="Live Product">
-</a>
-<a href="https://github.com/yashransubhe-prog/codeforensic">
-  <img src="https://img.shields.io/badge/SOURCE-GITHUB-181717?style=for-the-badge&logo=github" alt="Source">
-</a>
-
+<img src="https://raw.githubusercontent.com/yashransubhe-prog/yashransubhe-prog/main/assets/product-workspace-v2.svg" width="100%" alt="Product engineering workspace"/>
 </div>
 
-### What it already does
+## Featured Work
 
-- Command Center for investigation priorities
-- Evidence Explorer for project context
-- Dependency Map using verified repository relationships
-- Security findings and risk signals
-- Website X-Ray for HTTP, headers, document and SEO evidence
-- Change History for available Git evidence
-- Forensic AI with Gemini integration
-- Early Windows Desktop Agent for local CPU / RAM / uptime telemetry
+### 🌌 Aurix
 
-### System path
+An **autonomous multimodal desktop agent & spatial voice assistant for Windows 11** supporting natural English, Hindi, and Hinglish commands (*"Bhai, Notepad khol"*), context-aware screen grounding, multi-step task queues with CSV/XLSX/PDF audit exports, and human-in-the-loop safety overrides.
 
-```text
-Repository / Website
-        │
-        ▼
-   CodeForensic
-        │
-        ├── Evidence Explorer
-        ├── Dependency Intelligence
-        ├── Security Analysis
-        ├── Website X-Ray
-        ├── Change History
-        └── Forensic AI
-```
+`Python` `Multimodal AI` `Windows Automation` `Speech Pipeline` `UI/UX`
 
-> **Engineering rule:** measured evidence is more valuable than impressive-looking fake data.
+[**View Repository →**](https://github.com/yashransubhe-prog/Aurix)
 
 ---
 
-## 03 / PROJECT UNIVERSE
+### 🖥️ Nexus Present
 
-<table>
-<tr>
-<td width="50%" valign="top">
+An AI-powered presentation platform designed to transform a prompt into a structured, presentation-ready deck with generated content, reusable slide layouts, and fast visual editing.
 
-### 🧬 CodeForensic
-**Software investigation platform**
+`AI Integration` `Presentation Automation` `UI/UX` `Product Design`
 
-React · TypeScript · Express · Prisma · PostgreSQL · Gemini · React Flow
-
-[Open Repository](https://github.com/yashransubhe-prog/codeforensic) · [Live App](https://codeforensic-web.onrender.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡 Neo Vault Security
-**Security-focused project**
-
-Exploring secure software concepts and defensive engineering.
-
-[Open Repository](https://github.com/yashransubhe-prog/Neo-Vault-Security)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎧 Cosmos Music Engine
-**Media / experience project**
-
-A different product direction focused on interactive music experience.
-
-[Open Repository](https://github.com/yashransubhe-prog/Cosmos-Music-Engine)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏔 JeevanSetu
-**AI-assisted disaster / landslide project**
-
-Prototype work around emergency response and landslide-risk use cases.
-
-[Open Repository](https://github.com/yashransubhe-prog/jeevansetu)
-
-</td>
-</tr>
-</table>
+[**View Repository →**](https://github.com/yashransubhe-prog/Nexus-Present)
 
 ---
 
-## 04 / TECH STACK
+### ⚙️ Nexus Ops
+
+An industrial operations management suite for coordinating distributed teams, assignments, and evidence-based workflows. Designed around role-based interfaces, real-time operational data, and structured oversight for high-stakes field environments.
+
+`Flutter` `Dart` `Firebase` `RBAC` `Real-time Data`
+
+[**View Repository →**](https://github.com/yashransubhe-prog/Nexus-Ops)
+## Nexus Dynamics
+
+**Nexus Dynamics** is an independent software development lab and innovation suite focused on building high-integrity software systems, especially products that connect operational workflows with executive-level oversight.
+
+Its current product direction includes:
+- **Nexus Present** — AI-assisted presentation generation and visual storytelling
+- **Nexus Ops** — industrial workflow, operational monitoring and role-based field management
+
+Core engineering themes include **Flutter/Dart development, Firebase-backed real-time systems, role-based access control, operational workflow design and product-focused UI/UX**.
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,react,nodejs,express,postgres,prisma,git,github,vscode&perline=11" alt="Technology stack">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
-</div>
+<br/>
 
-### Current working stack
-
-| Layer | Technologies |
-|---|---|
-| Frontend | React 19, Vite, TypeScript, Motion, React Flow, Recharts |
-| Backend | Node.js, Express 5, TypeScript |
-| Database | PostgreSQL, Neon, Prisma |
-| Auth | JWT, bcrypt, Google OAuth |
-| AI | Gemini API |
-| Deployment | Render, Neon, GitHub Actions |
-| Desktop direction | Electron + Node.js OS APIs |
-| Development | VS Code, Git, GitHub |
-
----
-
-## 05 / CURRENT BUILD MODE
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yashransubhe-prog&theme=transparent&hide_border=true&ring=7C5CFF&fire=19B88A&currStreakLabel=7C5CFF" alt="GitHub streak">
-
-</div>
-
-I am currently focused on:
-
-- making CodeForensic easier to understand at first glance;
-- improving security evidence quality and remediation detail;
-- strengthening dependency extraction;
-- grounding Forensic AI more deeply in project evidence;
-- expanding the Windows desktop companion from browser telemetry to real OS-level signals.
-
----
-
-## 06 / ENGINEERING PRINCIPLES
-
-<div align="center">
-
-| 01 | 02 | 03 | 04 |
-|---|---|---|---|
-| **Real data first** | **Explain the evidence** | **Simple before complex** | **No fake metrics** |
-
-</div>
-
-I prefer products where a user can understand the purpose in seconds, then go deeper when needed.
-
----
-
-## 07 / LIVE SIGNAL
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashransubhe-prog&bg_color=00000000&color=7C5CFF&line=19B88A&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111"/>
 
 </div>
 
 ---
 
-## 08 / CONTACT & EXPLORE
+<div align="center">
+<img src="https://raw.githubusercontent.com/yashransubhe-prog/yashransubhe-prog/main/assets/engineering-growth-v2.svg" width="100%" alt="Engineering growth"/>
+</div>
+
+## Experience & Credentials
+
+**Zero Trust Cloud Security Virtual Internship** — EduSkills Foundation®
+
+**ServiceNow Virtual Internship Program (VIP)** — ServiceNow University × AICTE × TheSmartBridge  
+Hands-on exposure to **ServiceNow platform fundamentals, administration, Agentic AI concepts, Flow Designer / workflow automation, Automated Test Framework (ATF), reports & dashboards, and CSA exam preparation**.
+
+**Cybersecurity**
+- Cisco — Introduction to Cybersecurity
+- Cisco — Junior Cybersecurity Analyst Career Path
+- NASSCOM — Cisco Cybersecurity Essentials
+- Zscaler — Fundamentals of Cybersecurity (EDU-102)
+- Zscaler — Introduction to Networking for Cyber Professionals
+
+**Cloud & Industry Learning**
+- Ultimate AWS Certified Solutions Architect Associate 2026 — Udemy
+- Mastercard Cybersecurity Job Simulation — Forage
+- Tata Data Visualisation Job Simulation — Forage
+
+---
+
+## Recognition
+
+**🥇 First Place — Internal Hackathon for Smart India Hackathon 2025**  
+NSRIT in collaboration with AICTE
+
+**Smart India Hackathon 2025** — AICTE credential
+
+---
+
+## Beyond Code
+
+### 🏛️ HERITAGE — The Epic Indian History
+
+Independent digital history platform combining **structured historical research, long-form digital publishing and responsive web design**. The site includes articles, historical timelines, Indian legends and published books, presented through a modern browsing experience.
+
+[**Visit Live Website →**](https://heritage.bharatwisdom.com/)
+
+---
 
 <div align="center">
 
-<a href="https://github.com/yashransubhe-prog">
-  <img src="https://img.shields.io/badge/GitHub-yashransubhe--prog-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-<a href="https://codeforensic-web.onrender.com/">
-  <img src="https://img.shields.io/badge/Live-CodeForensic-6C4BFF?style=for-the-badge&logo=render&logoColor=white" alt="CodeForensic">
-</a>
+### Build it. Understand it. Improve it.
 
-<br><br>
+I’m currently strengthening **Java, DSA and Core CS** while building deeper skills in **security, cloud and system design**.
 
-### BUILDING → TESTING → INVESTIGATING → IMPROVING
+<br/>
 
-<sub>Profile designed as an engineering portfolio, not a badge collection.</sub>
+<a href="mailto:yashransubhe@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/yash-ransubhe-252258287"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
