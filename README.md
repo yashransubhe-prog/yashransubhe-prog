@@ -26,43 +26,33 @@ B.Tech CSE student at **NSRIT (2024–2028)** building mobile and web products w
 
 ## Featured Work
 
-### 🎧 Cosmos Music
-Cross-platform audio application built with **Flutter and Dart**, focused on responsive UI, local media indexing and smooth playback experiences.
+### 🌌 Aurix
 
-`Flutter` `Dart` `Audio` `Mobile`
+An **autonomous multimodal desktop agent & spatial voice assistant for Windows 11** supporting natural English, Hindi, and Hinglish commands (*"Bhai, Notepad khol"*), context-aware screen grounding, multi-step task queues with CSV/XLSX/PDF audit exports, and human-in-the-loop safety overrides.
 
-[**View Repository →**](https://github.com/yashransubhe-prog/Cosmos-Music-Engine)
+`Python` `Multimodal AI` `Windows Automation` `Speech Pipeline` `UI/UX`
+
+[**View Repository →**](https://github.com/yashransubhe-prog/Aurix)
+
+---
 
 ### 🖥️ Nexus Present
-An **AI-powered presentation platform** designed to transform a prompt into a structured, presentation-ready deck with generated content, reusable slide layouts and fast visual editing.
+
+An AI-powered presentation platform designed to transform a prompt into a structured, presentation-ready deck with generated content, reusable slide layouts, and fast visual editing.
 
 `AI Integration` `Presentation Automation` `UI/UX` `Product Design`
 
 [**View Repository →**](https://github.com/yashransubhe-prog/Nexus-Present)
 
+---
+
 ### ⚙️ Nexus Ops
-An **industrial operations management suite** for coordinating distributed teams, assignments and evidence-based workflows. Designed around role-based interfaces, real-time operational data and structured oversight for high-stakes field environments.
+
+An industrial operations management suite for coordinating distributed teams, assignments, and evidence-based workflows. Designed around role-based interfaces, real-time operational data, and structured oversight for high-stakes field environments.
 
 `Flutter` `Dart` `Firebase` `RBAC` `Real-time Data`
 
 [**View Repository →**](https://github.com/yashransubhe-prog/Nexus-Ops)
-
-### 🛡️ Neo Vault
-Mobile security utility exploring **digital privacy, secure storage and defensive software design**.
-
-`Security` `Privacy` `Mobile`
-
-[**View Repository →**](https://github.com/yashransubhe-prog/Neo-Vault-Security)
-
-### 🏔️ JeevanSetu
-Emergency-response prototype developed in a hackathon context, exploring technology-assisted response experiences.
-
-`AI` `Emergency Response` `Prototype`
-
-[**View Repository →**](https://github.com/yashransubhe-prog/jeevansetu)
-
----
-
 ## Nexus Dynamics
 
 **Nexus Dynamics** is an independent software development lab and innovation suite focused on building high-integrity software systems, especially products that connect operational workflows with executive-level oversight.
