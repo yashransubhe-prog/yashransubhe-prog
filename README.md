@@ -9,7 +9,7 @@
 B.Tech CSE student at **NSRIT (2024–2028)** building mobile and web products with a growing focus on **security, cloud and scalable software engineering**.
 
 <a href="https://www.linkedin.com/in/yash-ransubhe-252258287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:yashcreations2219@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://google.com/mail/?view=cm&fs=1&to=yashcreations2219@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/yashransubhe-prog?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 <br/><br/>
@@ -139,7 +139,7 @@ I’m currently strengthening **Java, DSA and Core CS** while building deeper sk
 
 <br/>
 
-<a href="mailto:yashcreations2219@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://google.com/mail/?view=cm&fs=1&to=yashcreations2219@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/yash-ransubhe-252258287"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
